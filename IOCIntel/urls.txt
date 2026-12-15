@@ -37,6 +37,7 @@ http://130.94.6.228/update.tar.gz
 http://132.243.175.158:8008/FinalNimAgent.exe
 http://134.0.0.0
 http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
+http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json|Miner
 http://134.255.225.217:8082/get/uicaNWXeUJ/netsrv.exe
 http://135.181.123.177/api/service/makelog
 http://135.181.237.59:443
@@ -68,6 +69,7 @@ http://144.172.112.239:4782
 http://144.172.112.50/api/service/makelog
 http://144.172.96.35/api/service/makelog
 http://144.31.6.10:7444
+http://144.31.6.10:7444/api/v1/data|Information
 http://146.70.41.178:4444/logs
 http://147.124.202.205/api/service/makelog
 http://149.129.37.105:30005
@@ -301,6 +303,7 @@ http://38.180.83.166/6CDF0FC26CDF0FC2
 http://38.207.178.192:50813/EasyConnectUpdata_Log.txt
 http://38.207.178.192:50813/MySQL_LOG.txt
 http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
+http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe|Miner
 http://38.255.43.60:8081////clients/payloads/kxe.py'
 http://38.255.43.60:8081////clients/stagers/kxe.py'
 http://38.33.137.165:21053
@@ -392,7 +395,11 @@ http://45.32.144.255/update/update.exe.
 http://45.32.158.54/5e51aff54626ef7f/x86_64
 http://45.32.187.213:4455
 http://45.32.187.213:8091
+http://45.39.198.18/install.ps1|XMRig
 http://45.39.198.18:8081/install.ps1'
+http://45.39.198.18:8081/install.ps1|XMRig
+http://45.39.198.18:8081/xmrig.exe.gz|XMRig
+http://45.39.198.18:8081/xmrig.exe|XMRig
 http://45.74.4.179:3000/
 http://45.74.4.179:8080/admin/
 http://45.74.4.179:8090/
@@ -429,6 +436,7 @@ http://5.78.73.122:81/private/bins.sh
 http://5.78.73.122:81/private/python3.6
 http://5.ahd187.com/thirdsdk/flowcashpack/
 http://5.tcp.ngrok.io:22934
+http://51.146.240.30/vmware.exe|hcons-agent
 http://51.81.104.115/nuts/bolts
 http://51.81.104.115/nuts/x86
 http://51.91.77.94:13339/termite/51.91.77.94:13337
@@ -2547,6 +2555,7 @@ https://166.0.132.237:7044/rcv/
 https://178.16.53.236:6343/gateway/pqnrojhl.adc7k
 https://179.43.175.22
 https://179.43.175.22/dl/credscan6.ps1
+https://179.43.175.22/dl/credscan6.ps1|Case
 https://185.126.255.132/requestor.php
 https://185.99.2.196/api/v12
 https://194.213.18.133.sslip.io:23088/app/js/jquery.min.js
@@ -5239,6 +5248,7 @@ https://x.fybw.org/
 https://x.xn--80aclvcqeaduhb.xn--p1ai/
 https://x.xxyltd.com/app
 https://x0.at/qOfN.msi
+https://x132v.com/
 https://xosix.clay.rest/login
 https://xunira.cloud/C.GRE'
 https://xxxmorritas.com/
