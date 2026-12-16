@@ -11,10 +11,15 @@ http://103.77.242.187/receive.php
 http://103.86.86.244:800/Gateway/deploy_silent1.Ps1
 http://103.86.86.244:800/Gateway/r.Zip
 http://103.86.86.244:800/V/deploy.Ps1
+http://104.234.174.170:18080/api/v1/implant/payload/build-
+http://104.234.174.170:18080/api/v1/implant/payload/build-1789538594688620135
+http://104.234.174.170:18080/api/v1/implant/payload/build-1789723367465171009
 http://104.238.149.198:12349/BVN0VEdddye5odDFVR
 http://104.248.17.222:80/linux-update-repos.elf
 http://107.172.135.60/96/ibredgoodforbestthingscomingbackform.hta
 http://107.172.235.213/87/img_015059.png
+http://107.173.21.218:8099/ark.x64.dll
+http://107.174.144.145:8888/CVE-2022-21882.exe
 http://107.175.82.242:9000/wilow/psychedeliclove.exe
 http://107.175.82.242:9000/wilow/psychedeliclove.exe.
 http://107.175.82.242:9000/wilow/psychedeliclove.exe`
@@ -36,6 +41,9 @@ http://130.94.30.168:8080
 http://130.94.6.228/update.tar.gz
 http://132.243.175.158:8008/FinalNimAgent.exe
 http://134.0.0.0
+http://134.122.189.6:28238/agent_windows.exe
+http://134.122.189.6:29242/EfsPotato.cs
+http://134.122.189.6:29242/agent_v2.exe
 http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
 http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json|Miner
 http://134.255.225.217:8082/get/uicaNWXeUJ/netsrv.exe
@@ -164,6 +172,8 @@ http://192.153.57.9/private/svchost.exe
 http://192.159.99.83/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 http://192.227.211.41:8040/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 http://192.227.219.79:4550
+http://192.236.166.177/VSPerfCmd.exe
+http://192.236.217.54/onedrive_cli.exe
 http://192.253.248.181/api/v1/getscpt/
 http://192.36.27.51/TechSupV18Fix3.zip
 http://193.233.202.17:9001
@@ -395,6 +405,8 @@ http://45.32.144.255/update/update.exe.
 http://45.32.158.54/5e51aff54626ef7f/x86_64
 http://45.32.187.213:4455
 http://45.32.187.213:8091
+http://45.32.73.92/dl/GoogleUpdate_8a58ae93cbafb945.exe
+http://45.39.198.18/install.ps1
 http://45.39.198.18/install.ps1|XMRig
 http://45.39.198.18:8081/install.ps1'
 http://45.39.198.18:8081/install.ps1|XMRig
@@ -551,6 +563,7 @@ http://7p.game
 http://7p.game/group.html
 http://7uspin.us
 http://7uspin.us/group.html
+http://8.219.82.21/yuze-Windows-X64.exe
 http://80.85.154.48:443
 http://80.85.157.117:443
 http://82.115.223.78/private/dwm.exe
@@ -593,6 +606,9 @@ http://83.252.42.112/rondo.x86_64
 http://84.200.205.145:55557/junk50k.bin
 http://84.200.80.252/SAgentInstaller_16.7.10368.56560.zip
 http://84.200.80.252/SAgentInstaller_16.7.10368.56560.zip'
+http://84.21.189.10:443/audioservice_m9vk.exe
+http://84.21.189.10:443/netoptimizer.exe
+http://84.21.189.10:443/resourcemgr_mwx2.exe
 http://84.54.33.192:8040/Bin/ScreenConnect.ClientSetup.msi
 http://85.11.161.198:6600/qffww8ph/2DTYOKUEN.msi
 http://85.137.53.71:8080
@@ -744,8 +760,11 @@ http://ai-like.net/95126aeb-4120-56b1-8c9e-63fdf0c0b6f9
 http://ai-scorepredict.com
 http://ai-scorepredict.com/static/analytics.html
 http://ai.fdswgw.shop/one.mp4
+http://ai104xrppc.smartrelease.jp
+http://ai4education.me/lGHVDcUniB/app_windows_amd64.exe
 http://ajskbnrs.xn--jor0b302fdhgwnccw8g.com
 http://ajskbnrs.xn--jor0b302fdhgwnccw8g.com/gogo/list.html
+http://akgdsakfnsdkfgnsdgnjanfjabgjsdnfkdsagjdanfsanf.top/ws/client
 http://akiliridge.com:1414
 http://alababababa.cloud/cVGvQio6.txt.
 http://albacosmeticos.online/
@@ -834,6 +853,7 @@ http://api80.c2iznja.com/Windows_Defender/Malwarebytes/
 http://apirequestaccess.com/cfirm.php?token=QsKjQ1pEd43R33hJ1xV4LQwIVE8
 http://app.bytevista.cloud/wfree
 http://app.compassidea.org/vcamv8/drvMac-an5r.patch
+http://app.de/view/raw/f0c19252
 http://app.evaluino.com/v86/drvMac-an5r.patch
 http://app.evaluza.com/hbrev1023/drvMac-tk5i.patch
 http://app.miloyannopoulos.com/download
@@ -917,6 +937,7 @@ http://betiv.fun/7456f63a46cc318334a70159aa3c4291.txt
 http://biesmanscars.biz:4484
 http://biesmanscars.biz:4489
 http://bigfile.jaycloudlab.com/download.php?id=745896
+http://bigtech.geo-tech.tech:443
 http://biklkfd.com/upd
 http://binance-idexchange.com/333.mp4
 http://binance-idexchange.com/333.mp4Type:
@@ -1003,6 +1024,7 @@ http://ccsigen321qc.com/pelog
 http://ccsigen321qc.com/result
 http://cdn-cookie.com/recorder.js
 http://cdn-static.okendo.io/reviews-widget-plus/js/okendo-reviews.js
+http://cdn.ai4education.me/4O43etfejy/app_windows_amd64.exe
 http://cdn.data-2920.com/app.vue.js
 http://cdn.erpsaz.com/admin.php
 http://cdn.jazenetworks.com/Application
@@ -1122,6 +1144,7 @@ http://def.ball-strike-up.shop/
 http://dennyslistens.autos/rs3mb9p
 http://deprivy.stified.sbs/proc.php
 http://deutz-diagnose.de/zz9911b/c.php
+http://devcloud.omikai.com/assets/font/o.json
 http://dfbdw3tyge.info/tmp
 http://dfbdw3tyge.info/tmp/
 http://directindustry.duckdns.org:4449
@@ -1239,6 +1262,7 @@ http://faceit.verify-dota2.com/
 http://faeytrdeaw.gu.cc
 http://fanonlyatn.xyz/files/
 http://fastdownloads.live/dl/putty.exe
+http://fdghertherthrthertherthert.shop/ws/client
 http://fdn4apex.com/fdn4apex.mp4
 http://fdn4apex.com/fdn4apex.mp4Type:
 http://featherstorage.com/1637.exe
@@ -1270,6 +1294,7 @@ http://frontier-shops-timothy-cal.trycloudflare.com/DE
 http://frontier-shops-timothy-cal.trycloudflare.com/documents/
 http://frontier-shops-timothy-cal.trycloudflare.com/rec.wsh
 http://fruitbrat.com:443
+http://ft1e.com/x
 http://ftp.vietnam852.com/down.exe.
 http://ftp.vietnam852.com:88
 http://ftp.vietnam852.com:88/post.php
@@ -1355,6 +1380,7 @@ http://greotipu.com.es/pee/livepanel
 http://grillmasterchef.com/90e4a147-1234-505c-a024-062e543b5df8/timer6
 http://grinvan.com/vims/browser/
 http://grupoathos.com/jm/fl60e12b8178.txt
+http://grupocapp.com/sharedDir
 http://gsbauwu1hsa.legalaro.com/nmasn/
 http://guest03442-booking.com/17149438
 http://guildmerger.co/verify/eminem
@@ -1476,6 +1502,7 @@ http://jaiydteds.love
 http://jamerimprovementsllc.com/ao9o
 http://japanroom.com/board/DATA/1288247428101.jpg
 http://jdiazmemory.com/4/verify.sh
+http://jin.vm7um.cc/ws/v2/conn?sessionId=
 http://jjf.life/OpenSSL/build.exe
 http://join.gnd.run/device
 http://joinmatchy.com/hollyland
@@ -1632,6 +1659,7 @@ http://marketplace24ei.ru//
 http://marketplace24ei.ru/790628.php
 http://marriage-step-wave-heavy.trycloudflare.com:443
 http://marshmellowflowerscar.info
+http://marutizeolite.com/css/jsc/load/folder/div/
 http://mb002.jaguar-distributor.syslogcollector.com:12000
 http://mcstb.anyevonline.com:8000
 http://md.kleenghjah.com:4449
@@ -2183,6 +2211,8 @@ http://tiktokgplya.sbs
 http://time.microsft.run:123
 http://timelevel12.com/big
 http://timelevel12.com/big.
+http://tkskz.bond/12983y
+http://tkskz.bond:80/download/setup
 http://tms.yokatvonline.com:8443
 http://tofukai.cfd/2/verify.sh
 http://token.llm7.io/?subscription=show
@@ -2223,6 +2253,7 @@ http://tz.ohtcm.com/jump/ov.js
 http://tz.suucx.com/jump/ov.js
 http://uawwydy3qas6ykv.xyz
 http://udlg.nl/tmp/
+http://ukrainian-queens.com/ref?src=
 http://unicredit-tme.shop/
 http://union.macoms.la/jquery.min-3.6.8.js
 http://union.macoms.la/jquery.min-4.0.2.js
@@ -2558,6 +2589,7 @@ https://179.43.175.22/dl/credscan6.ps1
 https://179.43.175.22/dl/credscan6.ps1|Case
 https://185.126.255.132/requestor.php
 https://185.99.2.196/api/v12
+https://192.253.248.42/dl/GoogleUpdate.exe
 https://194.213.18.133.sslip.io:23088/app/js/jquery.min.js
 https://194.5.249.156/api/v10
 https://195.123.241.175/api/v153
@@ -2823,6 +2855,7 @@ https://api-docs.freewheel.tv/advertiser/v2.0/discuss/60a53c1531fb4d001c01435e
 https://api-prod.secboxes.com:443/download
 https://api-v1.getpaperclipp.com/health
 https://api.3n7wj.com
+https://api.chavejverificacao.com/api/
 https://api.clearit.sbs/test
 https://api.clearit.sbs/uploadfiles
 https://api.cloudfareproxy2618.xyz
@@ -2845,6 +2878,7 @@ https://api.jz-aws.info/public/images/
 https://api.keyval.org
 https://api.live-updates.online/v1
 https://api.live-updates.online/v2
+https://api.lumvinox.com/api/
 https://api.mywalletsss.store/api/validate/files
 https://api.mywalletsss.store/api/validate/project-env
 https://api.mywalletsss.store/api/validate/system-info
@@ -2858,6 +2892,7 @@ https://api.npoint.io/641d37178a880b1e8b8f
 https://api.npoint.io/933a731a5e97f4b45249
 https://api.npoint.io/ddae72efbb6714fae922
 https://api.package.coreservice.io:10443/api/version/
+https://api.primepriefing.com/api/'
 https://api.qtss.cc:443/en/about?source=redhat&id=v1.0
 https://api.qtss.cc:443/en/about?source=redhat&id=v1.1
 https://api.qtss.cc:443/en/about?source=redhat&id=v1.2
@@ -2880,6 +2915,7 @@ https://api.sync-master.online/v1
 https://api.sync-master.online/v3
 https://api.telegram.org/bot7522684505:AAEODeii83B_nlpLi0bUQTnOtVdjc8yHfjQ/sendDocument?chat_id=-1002503889864]
 https://api.testylhg24.online
+https://api.vareltrix.com/api/.
 https://api.weatherlive.world/br_upgrade/upgradeV2/getConfigs
 https://api.wigetticks.com/logout/private-response.php?8D1V4th3
 https://api.wiresguard.com/api/FileUpload/submit
@@ -2888,6 +2924,7 @@ https://api.wiresguard.com/api/getInfo/v1
 https://api.wiresguard.com/update/v1
 https://api.wiresguard.com/users/system
 https://api.wizzleticks.com/claims/scope-schema.php?4ManBBdA
+https://api.zensatia.com/api/
 https://apimantax.otax.fun
 https://apixnxx.otax.fun
 https://app-site-association.cdn-apple.info:443/updates.rss
@@ -3010,6 +3047,7 @@ https://betwiner.org/
 https://bibshe.com/
 https://bigassporntrends.com
 https://bigfile.crabdance.com/recaptcha.html
+https://bigtech.geo-tech.tech/dl/gu-pack.txt
 https://billeteriecelinedion.com/en/
 https://bimb.claybaster.top/login
 https://binancealliancesintro.com/group.html
@@ -3374,6 +3412,14 @@ https://deepveindrilling.com/?s=49b7ca5f&fp=
 https://deepveindrilling.com/?s=d35c5031
 https://defenceprodindia.site/server.php?file=Reader_en_install
 https://desisexy.org/
+https://deutz-diagnose.de/Update-Server/Deutz/scripts/GetContentListWildcard.php
+https://deutz-diagnose.de/Update-Server/Deutz/scripts/GetContentListWildcard.php.
+https://deutz-diagnose.de/zz9911b/b.php
+https://deutz-diagnose.de/zz9911b/c.php
+https://deutz-diagnose.de/zz9911b/c.php.
+https://deutz-diagnose.de/zz9911b/g.php
+https://deutz-diagnose.de/zz9911b/p.ps1
+https://deutz-diagnose.de/zz9977b/c.php
 https://devwrapi.washrocks.com/auth/en/verification.php
 https://devwrapi.washrocks.com/home/verification.php
 https://dewa-ae.mandegroupeinternational.org/gov/verification.php
@@ -4097,6 +4143,7 @@ https://markatuna.com/docusign/docusign/Windows/utility.php/download/index.php
 https://marketexpresso.site/admin/
 https://marketplace24ei.ru//
 https://marketplace24ei.ru/790628.php
+https://marutizeolite.com/css/jsc/load/folder/div/vpqhfdnf/
 https://masterdarky.com/WindowsUpdate.msi
 https://maxxy.site/ftx/
 https://maybach.clayratnik.top/login
@@ -4104,6 +4151,7 @@ https://mcagov.cc/download.php?type=exe.
 https://mcaluminios.pt/refresh/
 https://mcnn.ru:8443/jquery-3.3.1.slim.min.js
 https://mconnectsz.nsocumentzs.com/Bin/ZOOM.ClientSetup.exe?e=Access&y=Guest
+https://mdm-server-update-telemetry-bbestlite.sbs
 https://mdsspares.co.za/ftx/
 https://meal-formula.com/
 https://mechiraz.com/cart/checkout/files/update_info.aspx
@@ -4704,6 +4752,8 @@ https://socifiapp.com/api/reports/upload
 https://softwares.dailydownloads.net/products/microsoft/office/product-key/DB2F.activation.key
 https://solana-rpc.publicnode.com
 https://solidegypt.net/
+https://solitas.sbs/2/api
+https://solitas.sbs/2/api.
 https://solmon.claysrat.top/login
 https://solthere.net/api/v1/redeem
 https://solthere.net/justacoolkat10
@@ -4937,6 +4987,7 @@ https://uasputnik.com/elita.msi`
 https://uasputnik.com/sputnik.html
 https://uggsbootsoutletonlines.us/zu86cmz
 https://ukankingwithea.com
+https://ukrainian-queens.com/ref?src=DcLSerSc65sEyHCAKXgH
 https://un.info.np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx'
 https://unica.md/
 https://unitedkrew.com/dh7my83
